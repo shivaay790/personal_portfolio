@@ -3,6 +3,7 @@ import HeroSection from '@/components/HeroSection';
 import AboutSection from '@/components/AboutSection';
 
 import PlaygroundSection from '@/components/PlaygroundSection';
+import SitesSection from '@/components/SitesSection';
 import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
@@ -88,6 +89,9 @@ const Index = () => {
           </div>
           <div id="playground" data-reveal>
             <PlaygroundSection onExploreProjects={handleExploreProjects} />
+          </div>
+          <div id="sites-wrapper" data-reveal>
+            <SitesSection />
           </div>
           <div id="contact" data-reveal>
             <ContactSection />

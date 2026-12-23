@@ -1,4 +1,4 @@
-import { Heart, Code, Coffee, FileText, Briefcase } from 'lucide-react';
+import { Heart, Code, Coffee, FileText, Briefcase, Shield } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Footer = () => {
@@ -15,6 +15,9 @@ const Footer = () => {
             </a>
             <a href="/compositional-generalization.pdf" className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-primary transition-colors">
               <FileText size={14} /> Compositional Generalization — ICML 2026 CompLearn
+            </a>
+            <a href="/privacy/" className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-primary transition-colors">
+              <Shield size={14} /> Privacy
             </a>
           </div>
 

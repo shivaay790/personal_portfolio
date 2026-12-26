@@ -20,7 +20,7 @@ const sites = [
   {
     name: 'Holo Ledger',
     url: 'https://cards.shivaaydhondiyal.online/',
-    description: 'Pokémon card prices and values, for every version of a card.',
+    description: 'English Pokémon card lists by Pokémon and by set, with every printed version.',
   },
   {
     name: 'Warehouse Notes',

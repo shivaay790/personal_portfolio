@@ -1,41 +1,33 @@
-import Navigation from '@/components/Navigation';
-import HeroSection from '@/components/HeroSection';
-import AboutSection from '@/components/AboutSection';
-
-import PlaygroundSection from '@/components/PlaygroundSection';
-import SitesSection from '@/components/SitesSection';
-import ContactSection from '@/components/ContactSection';
-import Footer from '@/components/Footer';
-import { useScrollReveal } from '@/hooks/useScrollReveal';
+import React from 'react';
+import HomeContent from '@/components/HomeContent';
 import SnakeTrailToggle from '@/components/SnakeTrailToggle';
 import EasterEggStar from '@/components/easter-egg/EasterEggStar';
 import NeonCursorBackground from '@/components/NeonCursorBackground';
-import WormholeSplash from '@/components/WormholeSplash';
-import React from 'react';
 import WormholeExact from '@/components/WormholeExact';
 import PortalTransition from '@/components/PortalTransition';
 import CursorSwitcher from '@/components/CursorSwitcher';
-
 import ProjectExplorer3D from '@/components/ProjectExplorer3D';
 import ProjectLauncher from '@/components/ProjectLauncher';
-
+import SafeEffect from '@/components/SafeEffect';
+import { hasWebGL } from '@/lib/webgl';
 
 const Index = () => {
-  useScrollReveal();
-  const [splashDone, setSplashDone] = React.useState(false);
+  // The 3D intro plays on top of the page; without WebGL there is no intro.
+  const [splashDone, setSplashDone] = React.useState(() => !hasWebGL());
   const [showWormhole, setShowWormhole] = React.useState(false);
   const [showProjectExplorer, setShowProjectExplorer] = React.useState(false);
   const [launchingProject, setLaunchingProject] = React.useState<any>(null);
 
   const handleExploreProjects = () => {
-    console.log('Explore Projects clicked - starting wormhole');
-    console.log('Current states before:', { splashDone, showWormhole, showProjectExplorer, launchingProject });
+    if (!hasWebGL()) {
+      // No 3D here: the same projects are listed on the page.
+      document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' });
+      return;
+    }
     setShowWormhole(true);
-    console.log('Set showWormhole to true');
   };
 
   const handleWormholeComplete = () => {
-    console.log('Wormhole complete - showing 3D explorer');
     setShowWormhole(false);
     setShowProjectExplorer(true);
   };
@@ -58,56 +50,48 @@ const Index = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      <NeonCursorBackground />
-      
-      {/* Initial splash screen */}
+      <SafeEffect>
+        <NeonCursorBackground />
+      </SafeEffect>
+
+      {/* Initial 3D intro, over the page */}
       {!splashDone && (
-        <WormholeExact key="splash" durationMs={5000} onDone={() => setSplashDone(true)} />
+        <SafeEffect onError={() => setSplashDone(true)}>
+          <WormholeExact key="splash" durationMs={5000} onDone={() => setSplashDone(true)} />
+        </SafeEffect>
       )}
-      
+
       {/* Portal transition to project explorer */}
       {showWormhole && splashDone && (
-        <PortalTransition key="explorer-transition" durationMs={5000} onDone={handleWormholeComplete} />
+        <SafeEffect onError={() => setShowWormhole(false)}>
+          <PortalTransition key="explorer-transition" durationMs={5000} onDone={handleWormholeComplete} />
+        </SafeEffect>
       )}
-      
 
-      
-      {/* Main portfolio content */}
-      {splashDone && !showWormhole && !showProjectExplorer && !launchingProject && (
+      {/* Main portfolio content: always there, also under the intro */}
+      {!showWormhole && !showProjectExplorer && !launchingProject && (
         <>
-          <SnakeTrailToggle />
-          <Navigation />
-          <EasterEggStar />
-          <CursorSwitcher />
-
-
-          <div id="hero" data-reveal>
-            <HeroSection />
-          </div>
-          <div id="about" data-reveal>
-            <AboutSection />
-          </div>
-          <div id="playground" data-reveal>
-            <PlaygroundSection onExploreProjects={handleExploreProjects} />
-          </div>
-          <div id="sites-wrapper" data-reveal>
-            <SitesSection />
-          </div>
-          <div id="contact" data-reveal>
-            <ContactSection />
-          </div>
-          <Footer />
+          {splashDone && (
+            <SafeEffect>
+              <SnakeTrailToggle />
+              <EasterEggStar />
+              <CursorSwitcher />
+            </SafeEffect>
+          )}
+          <HomeContent onExploreProjects={handleExploreProjects} />
         </>
       )}
-      
+
       {/* 3D Project Explorer */}
       {showProjectExplorer && (
-        <ProjectExplorer3D
-          onExit={() => setShowProjectExplorer(false)}
-          onProjectLaunch={handleProjectLaunch}
-        />
+        <SafeEffect onError={() => setShowProjectExplorer(false)}>
+          <ProjectExplorer3D
+            onExit={() => setShowProjectExplorer(false)}
+            onProjectLaunch={handleProjectLaunch}
+          />
+        </SafeEffect>
       )}
-      
+
       {/* Project Launcher */}
       {launchingProject && (
         <ProjectLauncher

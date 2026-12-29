@@ -9,6 +9,10 @@ const PAPER_FLOWFAKE = '/flowfake.pdf';
 const PAPER_COMPLEARN = '/compositional-generalization.pdf';
 const EMAIL = 'shivaaydhondiyal23@gmail.com';
 
+export const CONSULTING_TITLE = 'AI Consulting — Shivaay Dhondiyal | Voice AI latency, cost and evals';
+export const CONSULTING_DESCRIPTION =
+  'Part-time AI/ML consulting for seed-stage voice AI teams. Latency and cost per minute, STT/TTS pipelines, and eval infrastructure. Fixed-scope one-week pilots from $500; retainers from $1,500/mo.';
+
 const services = [
   {
     icon: Gauge,
@@ -86,13 +90,10 @@ const faqs = [
 const Consulting = () => {
   useEffect(() => {
     const prevTitle = document.title;
-    document.title = 'AI Consulting — Shivaay Dhondiyal | Voice AI latency, cost and evals';
+    document.title = CONSULTING_TITLE;
     const meta = document.querySelector('meta[name="description"]');
     const prevDesc = meta?.getAttribute('content') ?? '';
-    meta?.setAttribute(
-      'content',
-      'Part-time AI/ML consulting for seed-stage voice AI teams. Latency and cost per minute, STT/TTS pipelines, and eval infrastructure. Fixed-scope one-week pilots from $500; retainers from $1,500/mo.'
-    );
+    meta?.setAttribute('content', CONSULTING_DESCRIPTION);
     return () => {
       document.title = prevTitle;
       meta?.setAttribute('content', prevDesc);

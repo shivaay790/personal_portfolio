@@ -16,7 +16,7 @@ const SocialLink = ({ href, icon: Icon, label }: {
     href={href}
     target="_blank"
     rel="noopener noreferrer"
-    className={`p-4 rounded-xl border border-border/50 hover:border-primary transition-all duration-300 group bg-gradient-card interactive`}
+    className={`block p-4 rounded-xl border border-border/50 hover:border-primary transition-all duration-300 group bg-gradient-card interactive`}
   >
     <div className="flex items-center gap-3">
       <Icon size={24} className={`text-primary group-hover:scale-110 transition-transform`} />

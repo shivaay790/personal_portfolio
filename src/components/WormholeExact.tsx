@@ -12,9 +12,19 @@ export default function WormholeExact({ durationMs = 5000, onDone }: WormholeExa
 
   useEffect(() => {
     if (!hostRef.current) return;
-    let destroyed = false;
+    const page = document.documentElement;
+    page.classList.remove('intro'); // set in index.html so the page doesn't flash before the intro
+    const overflow = page.style.overflow;
+    page.style.overflow = 'hidden';
     let instance: any;
-    instance = wormhole.setupWormhole(hostRef.current!);
+    try {
+      instance = wormhole.setupWormhole(hostRef.current!);
+    } catch (error) {
+      console.warn('The 3D intro could not start:', error);
+      page.style.overflow = overflow;
+      onDone();
+      return;
+    }
 
     const t1 = window.setTimeout(() => setFade(true), Math.max(0, durationMs - 300));
     const t2 = window.setTimeout(() => onDone(), durationMs);
@@ -23,7 +33,7 @@ export default function WormholeExact({ durationMs = 5000, onDone }: WormholeExa
       window.clearTimeout(t1);
       window.clearTimeout(t2);
       // Best-effort cleanup if the factory returned a destroy API
-      destroyed = true;
+      page.style.overflow = overflow;
       try { instance?.(); } catch {}
       // Remove content
       if (hostRef.current) hostRef.current.innerHTML = '';

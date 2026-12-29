@@ -54,7 +54,7 @@ const HeroSection = () => {
   };
 
   return (
-    <section className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+    <section className="min-h-screen flex items-center justify-center relative overflow-hidden pt-44 pb-16 md:pt-20 md:pb-0">
       {/* Background Gradient */}
       <div className="absolute inset-0 bg-gradient-hero opacity-10" />
       

@@ -5,7 +5,7 @@ import path from "path";
 import { vitonApiPlugin } from "./vite-plugin-viton-api.js";
 
 // https://vitejs.dev/config/
-export default defineConfig(({ mode }) => ({
+export default defineConfig(({ mode, isSsrBuild }) => ({
   base: '/',
   server: mode === 'development' ? {
     host: "::",
@@ -44,12 +44,14 @@ export default defineConfig(({ mode }) => ({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  ssr: { noExternal: true },
   build: {
-    outDir: 'dist',
+    copyPublicDir: !isSsrBuild,
+    outDir: isSsrBuild ? 'dist-ssr' : 'dist',
     sourcemap: false,
     rollupOptions: {
       output: {
-        manualChunks: {
+        manualChunks: isSsrBuild ? undefined : {
           vendor: ['react', 'react-dom'],
           ui: ['@radix-ui/react-dialog', '@radix-ui/react-dropdown-menu', '@radix-ui/react-tooltip'],
         },

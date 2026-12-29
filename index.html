@@ -20,6 +20,21 @@
     <meta name="twitter:site" content="@shivaay_orbs" />
     <meta name="twitter:image" content="https://shivaay-orbs.dev/opengraph-image.png" />
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7978794686085732" crossorigin="anonymous"></script>
+    <!-- Before the 3D intro starts, keep the page black instead of flashing its text. Browsers without 3D show the text at once. -->
+    <style>html.intro{background:#000}html.intro body{visibility:hidden}</style>
+    <script>
+      (function () {
+        if (location.pathname !== "/") return;
+        try {
+          var c = document.createElement("canvas"), gl = c.getContext("webgl2") || c.getContext("webgl"), x;
+          if (!gl) return;
+          if ((x = gl.getExtension("WEBGL_lose_context"))) x.loseContext();
+        } catch (e) { return; }
+        var d = document.documentElement;
+        d.classList.add("intro");
+        setTimeout(function () { d.classList.remove("intro"); }, 4000);
+      })();
+    </script>
   </head>
 
   <body>

@@ -1,6 +1,8 @@
 import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
 import { Brain, Code2, Database, Rocket, Cpu, Lightbulb } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import YggdrasilTree from './YggdrasilTree';
 
 const SkillBubble = ({ skill, icon: Icon, level }: { skill: string, icon: any, level: number }) => (
@@ -26,6 +28,10 @@ const SkillBubble = ({ skill, icon: Icon, level }: { skill: string, icon: any, l
 
 
 const AboutSection = () => {
+  // The tree is an animated map of the entries that ProjectsSection lists as text, so it is drawn in the browser only.
+  const [showTree, setShowTree] = useState(false);
+  useEffect(() => setShowTree(true), []);
+
   const skills = [
     { skill: "Python", icon: Code2, level: 95 },
     { skill: "ML/DL Architecture", icon: Brain, level: 90 },
@@ -49,6 +55,31 @@ const AboutSection = () => {
             I'm passionate about creating intelligent solutions that make a difference. 
             My journey combines technical expertise with creative problem-solving.
           </p>
+          <div className="mt-8 max-w-3xl mx-auto text-left text-lg text-muted-foreground leading-relaxed space-y-4">
+            <p>
+              I'm Shivaay Dhondiyal, an AI and software engineer in New Delhi, India. I went to school at Delhi
+              Private School in Dubai and started my B.Tech in Computer Science at Delhi Technological University
+              in August 2024.
+            </p>
+            <p>
+              At the end of 2025 I worked at a healthcare startup on voice agents for hospitals. I built the speech
+              workflows and the analytics layer over more than a million calls a month. Automation went from roughly
+              35% to more than 60%, and backend integration errors dropped by 40%.
+            </p>
+            <p>
+              I also do research. Two of my papers were accepted at ICML 2026 workshops: one on detecting fake audio
+              with small liquid networks, and one on when a model can recombine what it has learned. Both are
+              linked further down this page.
+            </p>
+            <p>
+              The rest of my time goes into free websites that pull scattered facts into one place, like which plug
+              adapter fits which country, or which projector fits which room. And I take on part-time{' '}
+              <Link to="/consulting" className="text-accent-blue underline underline-offset-4 hover:text-primary">
+                consulting for voice AI teams
+              </Link>
+              .
+            </p>
+          </div>
         </div>
 
         {/* Skills Section */}
@@ -71,14 +102,14 @@ const AboutSection = () => {
       </div>
 
       {/* Yggdrasil Tree Section - Full screen height and width */}
-      <div className="w-full h-screen relative overflow-hidden">
+      {showTree && <div id="journey" className="w-full h-screen relative overflow-hidden">
         <div className="absolute top-12 left-0 w-full z-20 pointer-events-none">
           <h3 className="text-2xl font-display font-semibold text-center drop-shadow-lg">
             My <span className="text-accent-pink">Journey</span>
           </h3>
         </div>
         <YggdrasilTree />
-      </div>
+      </div>}
 
       {/* Journey Legend - The terminology moved here */}
       <div className="container mx-auto px-6 py-12">

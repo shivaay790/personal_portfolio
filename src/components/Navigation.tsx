@@ -1,6 +1,15 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { devLog } from '@/lib/logger';
+
+const SECTIONS = [
+  { id: 'about', label: 'About' },
+  { id: 'projects', label: 'Projects' },
+  { id: 'sites', label: 'My Sites' },
+  { id: 'playground', label: 'Playground' },
+  { id: 'contact', label: 'Contact' },
+];
 
 const Navigation = () => {
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -31,8 +40,26 @@ const Navigation = () => {
     }
   };
 
+  const links = SECTIONS.map(({ id, label }) => (
+    <a
+      key={id}
+      href={`#${id}`}
+      onClick={(e) => {
+        e.preventDefault();
+        scrollToSection(id);
+      }}
+      className="text-muted-foreground hover:text-foreground transition-colors whitespace-nowrap"
+    >
+      {label}
+    </a>
+  )).concat(
+    <Link key="consulting" to="/consulting" className="text-muted-foreground hover:text-foreground transition-colors whitespace-nowrap">
+      Consulting
+    </Link>
+  );
+
   return (
-    <nav className={`fixed top-0 left-0 right-0 z-50 transition-transform duration-300 ${
+    <nav aria-label="Main" className={`fixed top-0 left-0 right-0 z-50 transition-transform duration-300 ${
       isVisible ? 'translate-y-0' : '-translate-y-full'
     }`}>
       <div className="bg-background/80 backdrop-blur-md border-b border-border">
@@ -42,40 +69,16 @@ const Navigation = () => {
               Shivaay
             </div>
             
-            <div className="hidden md:flex space-x-8">
-              <button 
-                onClick={() => scrollToSection('about')}
-                className="text-muted-foreground hover:text-foreground transition-colors"
-              >
-                About
-              </button>
-              <button 
-                onClick={() => scrollToSection('about')}
-                className="text-muted-foreground hover:text-foreground transition-colors"
-              >
-                My Journey
-              </button>
-              <button 
-                onClick={() => scrollToSection('playground')}
-                className="text-muted-foreground hover:text-foreground transition-colors"
-              >
-                Playground
-              </button>
-              <button 
-                onClick={() => scrollToSection('contact')}
-                className="text-muted-foreground hover:text-foreground transition-colors"
-              >
-                Contact
-              </button>
-            </div>
+            <div className="hidden md:flex space-x-8">{links}</div>
 
             <Button 
               onClick={() => scrollToSection('contact')}
-              className="bg-primary hover:bg-primary-dark glow-primary"
+              className="mr-20 bg-primary hover:bg-primary-dark glow-primary"
             >
               Get In Touch
             </Button>
           </div>
+          <div className="md:hidden mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">{links}</div>
         </div>
       </div>
       

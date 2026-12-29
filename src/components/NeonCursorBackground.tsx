@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import three from '@/lib/threeRuntime';
+import { hasWebGL } from '@/lib/webgl';
 import {
   Color,
   Mesh,
@@ -41,6 +42,7 @@ export default function NeonCursorBackground() {
     let plane: Mesh;
     let hover = false;
 
+    if (!hasWebGL()) return;
     const destroy = three({
       el: hostRef.current,
       antialias: false,

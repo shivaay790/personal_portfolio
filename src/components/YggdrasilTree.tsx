@@ -18,7 +18,7 @@ interface TreeNode {
 const YggdrasilTree = () => {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [zoom, setZoom] = useState(2);
-  const [pan, setPan] = useState({ x: 0, y: 800 });
+  const [pan, setPan] = useState({ x: 0, y: 280 });
   const [isDragging, setIsDragging] = useState(false);
   const [dragStart, setDragStart] = useState({ x: 0, y: 0, panX: 0, panY: 0 });
   const [treeGrown, setTreeGrown] = useState(false);
@@ -123,11 +123,6 @@ const YggdrasilTree = () => {
 
   // Generate tree branches based on the journey
   const branches = [
-    { from: 'school', to: 'college-start' },
-    { from: 'college-start', to: 'aims-dtu' },
-    { from: 'college-start', to: 'yuvaan-dtu' },
-    { from: 'aims-dtu', to: 'cotech-intern' },
-    { from: 'yuvaan-dtu', to: 'cotech-intern' },
     { from: 'cotech-intern', to: 'ml-intro' },
     { from: 'cotech-intern', to: 'ml-intermediate' },
     { from: 'ml-intro', to: 'seo-forge' },
@@ -142,11 +137,11 @@ const YggdrasilTree = () => {
     { from: 'mental-health-chatbot', to: 'research-forge-hackathon' },
     { from: 'dream-team-hackathon', to: 'apogee-ctf' },
     { from: 'research-forge-hackathon', to: 'apogee-ctf' },
-    { from: 'apogee-ctf', to: 'ai-research-intern-dtu' },
+    { from: 'apogee-ctf', to: 'ai-research-intern' },
     { from: 'apogee-ctf', to: 'projects-node' },
     { from: 'projects-node', to: 'crowd-counting' },
     { from: 'crowd-counting', to: 'viton' },
-    { from: 'ai-research-intern-dtu', to: 'sih-gov-portal' },
+    { from: 'ai-research-intern', to: 'sih-gov-portal' },
     { from: 'viton', to: 'ir-image-enhancement' },
     { from: 'sih-gov-portal', to: 'ai-engineer-stealth' },
     { from: 'ir-image-enhancement', to: 'sih-grand-finalist' },
@@ -167,21 +162,21 @@ const YggdrasilTree = () => {
       {/* Time-based background gradients */}
       <div className="absolute inset-0 pointer-events-none z-0">
         <div className="h-[2000px] w-full flex flex-col" style={{ transform: `translateY(${pan.y * 0.8}px)` }}>
-          {/* Sem 1 (Aug - Nov 2024) */}
+          {/* Aug - Nov 2024 */}
           <div className="h-[15%] w-full bg-slate-900/60 transition-colors duration-1000" />
-          {/* Winter Vacations (Dec) - Dulling Effect */}
+          {/* Dec - Dulling Effect */}
           <div className="h-[5%] w-full bg-slate-950/90 backdrop-blur-sm" />
-          {/* Sem 2 (Jan - May 2025) - Normal Again */}
+          {/* Jan - May 2025 - Normal Again */}
           <div className="h-[15%] w-full bg-slate-900/60" />
-          {/* Summer Vacations (June - July) - Dulling Effect */}
+          {/* June - July - Dulling Effect */}
           <div className="h-[10%] w-full bg-slate-950/90 backdrop-blur-sm" />
-          {/* Sem 3 (Aug - Nov 2025) - Normal Again */}
+          {/* Aug - Nov 2025 - Normal Again */}
           <div className="h-[15%] w-full bg-slate-900/60" />
-          {/* Winter Vacations (Dec) - Dulling Effect */}
+          {/* Dec - Dulling Effect */}
           <div className="h-[5%] w-full bg-slate-950/90 backdrop-blur-sm" />
-          {/* Sem 4 (Jan - May 2026) - Normal Again */}
+          {/* Jan - May 2026 - Normal Again */}
           <div className="h-[15%] w-full bg-slate-900/60" />
-          {/* Summer Vacations (June - July 2026) - Dulling Effect */}
+          {/* June - July 2026 - Dulling Effect */}
           <div className="h-[20%] w-full bg-slate-950/90 backdrop-blur-sm" />
         </div>
       </div>

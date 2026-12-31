@@ -57,9 +57,7 @@ const AboutSection = () => {
           </p>
           <div className="mt-8 max-w-3xl mx-auto text-left text-lg text-muted-foreground leading-relaxed space-y-4">
             <p>
-              I'm Shivaay Dhondiyal, an AI and software engineer in New Delhi, India. I went to school at Delhi
-              Private School in Dubai and started my B.Tech in Computer Science at Delhi Technological University
-              in August 2024.
+              I'm Shivaay Dhondiyal, an AI and software engineer in New Delhi, India.
             </p>
             <p>
               At the end of 2025 I worked at a healthcare startup on voice agents for hospitals. I built the speech

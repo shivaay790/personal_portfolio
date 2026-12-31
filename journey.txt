@@ -10,18 +10,12 @@ AI Engineer – Stealth Startup (Partnered with Prosper AI) 	Nov 2025 – Dec 20
 Automated analytics for 1M+ healthcare calls/month, integrated Metabase dashboards, translating stakeholder requirements to scalable and reliable AI solutions with reduced escalations to 28%.  
 Built voice agent workflows for Fortune-30 hospitals, boosting automation from ~35% to 60%+ and cutting backend integration errors by 40%, using STT/TTS stacks.   
 
-AI Research Intern –  DTU	June 2025 – July 2025 
+AI Research Intern	June 2025 – July 2025 
 Developed Liquid Neural Network architecture for audio deepfake detection, achieving superior cross-dataset generalization compared to prior SOTA models like Wav2Vec2.0 and Whisper-DF.   
 
 AI Intern – COTECH IT Solutions	Sept 2024 – Oct 2024 
 Sentiment Analysis (NLP Project): Developed an NLP-based sentiment classifier on product reviews using TF-IDF, Word2Vec and Transformer models (BERT). 
 Carpole Problem (RL Project); Designed an RL-based optimization system using Proximal Policy Optimization (PPO), in customized simulation environments 
-
- 
-
-EDUCATION 
-B.Tech in Computer Science and engineering| Delhi Technological University CGPA:8.5				 2024 – Present 
-Senior Secondary (Class XII), CBSE | Delhi Private School, Dubai (DPSD) Percentage: 94.20%				  2024 
 
  
 
@@ -79,12 +73,6 @@ Built a vector-based recommendation engine leveraging Fashion-CLIP embeddings an
 Enhanced image realism through illumination-aware warping and perceptual loss tuning, improving garment–body texture fidelity 
  
 
-POSITION OF RESPONSIBILITY 
-
-- Cohead in AIMS DTU, The AIML Society of DTU, Aug 2024 - Jan 2026 
-- Corporate Executive, Yuvaan, Literature & Film Fest DTU, Aug 2024 – Aug 2025 
-- 
-
 ACHIEVEMENTS 
 - 2nd in Dream Team Challenge Hackathon (Competing amongst 1000+ participants).	Feb 2025 
 - 2nd in Research Forge Hackathon (Competing amongst 1200+ participants).	 Feb 2025 
@@ -103,4 +91,4 @@ CERTIFICATON
  
 
  
- You are are UI/UX developer and an expert in making UI, imrpove my current UI specifically the yagrasill part (C:\Users\Shivaay Dhondiyal\Desktop\shivaay\coding\2_projects\5_personal_portfolio\src\components\YggdrasilTree.tsx). so i want to put my full journey read the journey.txt to do this. so do it in proper order of dates. startin from school in 2011- 2024 and the collage start. joinig aims and yuvaan as 2 branches each node tells about each. ai intern at code tech. keep Intro to Machine Learning, Intermediate Machine Learning togather like 2 branch, then AI-Powered SEO Optimization, then Hand Gesture Recognition. then keep these 2 as 2 branches Machine Learning Specialization & dl specialtion. then Python for Trading: Basic, then Mental Health Chatbot, then 2 braches Dream Team Challenge and Research Forge Hackathon which come back and combine to main branch. then APOGEE '25 CTF. now 2 braches AI Research Intern and projects (which has 2 sequention nodes of DL Crowd Counting and VITON), then SIH 2 braches Government Internship Portal and IR Image Enhancement. back to main and 2 more banches AI Engineer – Stealth Startup and Grand Finalist – Smart India Hackathon (SIH0. in this sih we improved our gov internship portal. now back to main and 2 more splits to dec 2025 1st – ZervAI'25 Datathon and 2nd – Package'25 Case Competition and now. 10th jan 2026 paper 2 written feb 7th paper 3 written, march 1 paper 4 written,, may 01 paper 5 written to be published then personal portfolio. put all of this think of a proper plan 1st making sure it is viusally really good and break into doable tasks and do it
+ You are are UI/UX developer and an expert in making UI, imrpove my current UI specifically the yagrasill part (C:\Users\Shivaay Dhondiyal\Desktop\shivaay\coding\2_projects\5_personal_portfolio\src\components\YggdrasilTree.tsx). so i want to put my full journey read the journey.txt to do this. so do it in proper order of dates. ai intern at code tech. keep Intro to Machine Learning, Intermediate Machine Learning togather like 2 branch, then AI-Powered SEO Optimization, then Hand Gesture Recognition. then keep these 2 as 2 branches Machine Learning Specialization & dl specialtion. then Python for Trading: Basic, then Mental Health Chatbot, then 2 braches Dream Team Challenge and Research Forge Hackathon which come back and combine to main branch. then APOGEE '25 CTF. now 2 braches AI Research Intern and projects (which has 2 sequention nodes of DL Crowd Counting and VITON), then SIH 2 braches Government Internship Portal and IR Image Enhancement. back to main and 2 more banches AI Engineer – Stealth Startup and Grand Finalist – Smart India Hackathon (SIH0. in this sih we improved our gov internship portal. now back to main and 2 more splits to dec 2025 1st – ZervAI'25 Datathon and 2nd – Package'25 Case Competition and now. 10th jan 2026 paper 2 written feb 7th paper 3 written, march 1 paper 4 written,, may 01 paper 5 written to be published then personal portfolio. put all of this think of a proper plan 1st making sure it is viusally really good and break into doable tasks and do it

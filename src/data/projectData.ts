@@ -15,50 +15,6 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
-    id: 'school',
-    title: 'Schooling at DPSD',
-    date: '2011 - 2024',
-    shortDescription: 'Completed Senior Secondary with 94.20%',
-    fullDescription: 'Finished Class XII CBSE at Delhi Private School, Dubai (DPSD). Laid the foundation for my academic and technical journey.',
-    technologies: ['Academic Foundation', 'Mathematics', 'Physics'],
-    phase: 'roots',
-    position: { x: 50, y: 5 },
-    orbImage: '/orbs/c52d682d-306f-430f-b337-630faabf776f.png'
-  },
-  {
-    id: 'college-start',
-    title: 'DTU B.Tech CSE',
-    date: 'Aug 2024',
-    shortDescription: 'Started Computer Science at Delhi Technological University',
-    fullDescription: 'Began my engineering journey at DTU with a CGPA of 8.5. Immersed myself in the world of AI and Deep Learning.',
-    technologies: ['Computer Science', 'Algorithms'],
-    phase: 'roots',
-    position: { x: 50, y: 10 },
-    orbImage: '/orbs/c52d682d-306f-430f-b337-630faabf776f.png'
-  },
-  {
-    id: 'aims-dtu',
-    title: 'AIMS DTU Co-Head',
-    date: 'Aug 2024 - Jan 2026',
-    shortDescription: 'Led the AIML Society of DTU',
-    fullDescription: 'Served as Co-Head of AIMS DTU, organizing workshops and fostering an AI/ML culture among students.',
-    technologies: ['Leadership', 'Community Building', 'AI/ML'],
-    phase: 'roots',
-    position: { x: 42, y: 14 },
-    orbImage: '/orbs/33ef3e46-a9dd-449d-b1b1-961d9284834e.png'
-  },
-  {
-    id: 'yuvaan-dtu',
-    title: 'Yuvaan Corporate Executive',
-    date: 'Aug 2024 - Aug 2025',
-    shortDescription: 'Literature & Film Fest DTU',
-    fullDescription: 'Managed corporate relations and sponsorships for Yuvaan, DTU\'s premier literature and film festival.',
-    technologies: ['Management', 'Corporate Relations'],
-    phase: 'roots',
-    position: { x: 58, y: 14 },
-    orbImage: '/orbs/7ea291bf-9464-4c1a-bca0-d5796df6f9ab.png'
-  },
-  {
     id: 'cotech-intern',
     title: 'AI Intern - COTECH',
     date: 'Sept 2024 - Oct 2024',
@@ -205,8 +161,8 @@ export const projectsData: Project[] = [
     orbImage: '/orbs/0198c131-3560-4b3c-b4a3-b8b5753cee5b.png'
   },
   {
-    id: 'ai-research-intern-dtu',
-    title: 'AI Research Intern - DTU',
+    id: 'ai-research-intern',
+    title: 'AI Research Intern',
     date: 'June 2025 - July 2025',
     shortDescription: 'Audio Deepfake Detection',
     fullDescription: 'Developed Liquid Neural Network architecture for audio deepfake detection, outperforming SOTA models.',

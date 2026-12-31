@@ -14,7 +14,7 @@ Visit the portfolio at: [shivaaydhondiyal.online](https://shivaaydhondiyal.onlin
   - **Crowd Counting**: Real-time crowd density estimation
   - **Hand Gesture Recognition**: Gesture-based control
   - **Empathic AI Chatbot**: Emotion-aware conversational AI
-- **Yggdrasil Tree**: Explore Shivaay's academic and professional journey through an interactive tree visualization.
+- **Yggdrasil Tree**: Explore Shivaay's professional journey through an interactive tree visualization.
 - **Responsive Design**: Works beautifully on desktop and mobile devices.
 
 ## 🚀 Projects Connected

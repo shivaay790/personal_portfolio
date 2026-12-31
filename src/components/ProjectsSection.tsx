@@ -5,7 +5,7 @@ import { projectsData, Project } from '@/data/projectData';
 const byId = (id: string) => projectsData.find((p) => p.id === id);
 const pick = (...ids: string[]) => ids.map(byId).filter((p): p is Project => !!p);
 
-const experience = pick('ai-engineer-stealth', 'ai-research-intern-dtu', 'cotech-intern');
+const experience = pick('ai-engineer-stealth', 'ai-research-intern', 'cotech-intern');
 const projects = pick('sih-gov-portal', 'viton', 'crowd-counting', 'ir-image-enhancement', 'mental-health-chatbot', 'hand-gesture', 'seo-forge');
 const awards = pick('zervai-datathon', 'package-case-comp', 'sih-grand-finalist', 'apogee-ctf', 'dream-team-hackathon', 'research-forge-hackathon');
 

@@ -70,10 +70,6 @@ const tiers = [
 
 const faqs = [
   {
-    q: "You're still a student. Why is that not a risk?",
-    a: "I'm finishing a B.Tech at DTU, and that is exactly why this rate exists — it won't after I graduate. The last production system I worked on handled over a million calls a month. Start with the $500 week and judge the work rather than the CV; that's what the pilot is for.",
-  },
-  {
     q: 'How do time zones work?',
     a: "I'm in India and hold roughly four hours of overlap with US Pacific. I work async-first: written updates with numbers, a Loom for anything that needs a face, and a live call whenever it's genuinely faster. Most of my hours land while you sleep, so you wake up to a diff.",
   },
@@ -340,7 +336,7 @@ const Consulting = () => {
 
       <footer className="border-t border-border py-8">
         <div className="container mx-auto max-w-5xl px-6 text-sm text-muted-foreground">
-          Shivaay Dhondiyal · B.Tech CSE, Delhi Technological University · New Delhi, India
+          Shivaay Dhondiyal · New Delhi, India
         </div>
       </footer>
     </div>

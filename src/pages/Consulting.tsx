@@ -11,7 +11,7 @@ const EMAIL = 'shivaaydhondiyal23@gmail.com';
 
 export const CONSULTING_TITLE = 'AI Consulting — Shivaay Dhondiyal | Voice AI latency, cost and evals';
 export const CONSULTING_DESCRIPTION =
-  'Part-time AI/ML consulting for seed-stage voice AI teams. Latency and cost per minute, STT/TTS pipelines, and eval infrastructure. Fixed-scope one-week pilots from $500; retainers from $1,500/mo.';
+  'Part-time AI/ML consulting for seed-stage voice AI teams. Latency and cost per minute, STT/TTS pipelines, and eval infrastructure. Fixed-scope one-week pilots from $500; retainers from $2,600/mo.';
 
 const services = [
   {
@@ -49,7 +49,7 @@ const tiers = [
   },
   {
     name: 'Embedded',
-    price: '$1,500',
+    price: '$2,600',
     unit: 'per month · 10 hrs/week',
     features: [
       'Part-time, embedded with your engineering team',
@@ -59,7 +59,7 @@ const tiers = [
   },
   {
     name: 'Lead',
-    price: '$3,000',
+    price: '$5,200',
     unit: 'per month · 20 hrs/week',
     features: [
       'Everything in Embedded, at full availability',
